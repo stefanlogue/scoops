@@ -1,26 +1,26 @@
 {
-    "version": "0.32.0",
+    "version": "0.32.1",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.0/meteor-windows-386.zip",
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-386.zip",
             "bin": [
                 "meteor.exe"
             ],
-            "hash": "8ccccf5f3804636251a31d28909aa432f54b00c0609b5b640dc2cebdbcf9ac80"
+            "hash": "46d92776de31432646b3063f8e588fc0263edbe1859a8546721976c18b9073e9"
         },
         "64bit": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.0/meteor-windows-amd64.zip",
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-amd64.zip",
             "bin": [
                 "meteor.exe"
             ],
-            "hash": "ed54dc03a4010896783f8d1d02b91981f25799ca4119638bdbf1b18075264d49"
+            "hash": "16f97649e5e05e2bd1db56fd1df7feb4c8812133915a822e20cac6f18aff20fc"
         },
         "arm64": {
-            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.0/meteor-windows-arm64.zip",
+            "url": "https://github.com/stefanlogue/meteor/releases/download/v0.32.1/meteor-windows-arm64.zip",
             "bin": [
                 "meteor.exe"
             ],
-            "hash": "2c7e5e6e9c6f8f748488d0ebcbf76077e00421048d3f6af29b65ddc630d56d33"
+            "hash": "87077700772e516a21a35d0b72db7730d7bad97a902e24f2a63b93295b81e5e9"
         }
     },
     "homepage": "https://github.com/stefanlogue/scoops",
